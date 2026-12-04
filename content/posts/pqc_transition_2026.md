@@ -175,7 +175,7 @@ categories: [security, Computer Science]
 > 3. **對稱加密**：**拿著這把對稱鑰匙，高速加密傳輸所有資料**
 
 想像**小明**要透過一個**不值得信任的郵差**，把一大批機密文件寄給遠方的**小美**：
-
+![為什麼要升級 PQC？用「掛鎖與保險箱」一次看懂](/images/pqc-encryption-analogy.png)
 
 ```mermaid
 sequenceDiagram
@@ -210,7 +210,7 @@ sequenceDiagram
 **第三步細節補充：小明和小美如何進行「對稱加密與解密」？**
 
 經過第二步的交接後，**小明手上有一把保險箱鑰匙，小美手上也有一模一樣的同一把鑰匙**（全世界只有他們兩人有）。之後雙方來回傳遞的所有機密文件，都會透過以下四個動作完成：
-
+![對稱加密與解密怎麼運作？用「同一把鑰匙」一次看懂](/images/pqc-symmetric-encryption.png)
 
 ```mermaid
 flowchart LR
